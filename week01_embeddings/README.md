@@ -22,6 +22,12 @@
 - Домашнее задание на русском: [`homework.ipynb`](./homework.ipynb).
 - **Для зачисленных студентов:** отправьте оба файла, `seminar.ipynb` и `homework.ipynb`, в LMS, чтобы получить все баллы.
 
+### Дополнительная практика: классификация текстов
+
+Задание прошлых лет: предсказать зарплату по тексту вакансии. Английские оригиналы лежат в [архиве курса](../resources/_under_construction/25/week02_classification).
+- Семинар: [`seminar.ipynb`](./classification/seminar.ipynb).
+- Продолжение, сравнение архитектур: [`homework_part2.ipynb`](./classification/homework_part2.ipynb).
+
 ### Интерактивные объяснения, исследовательские упражнения, статьи
 - [NLP Course For You: векторные представления слов](https://lena-voita.github.io/nlp_course.html#preview_word_emb).
 - [NLP Course For You: классификация текстов](https://lena-voita.github.io/nlp_course.html#preview_text_clf).
