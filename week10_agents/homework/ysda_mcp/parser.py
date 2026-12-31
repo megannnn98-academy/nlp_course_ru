@@ -55,6 +55,6 @@ def parse_tasks() -> list[dict[str, str]]:
     return tasks
 
 
-# TODO: реализуйте функцию, которая получает список ближайших лекций из learning/timetable/
+# TODO: реализуй функцию, которая получает список ближайших лекций из learning/timetable/
 def parse_lectures() -> list[dict[str, str]]:
     raise NotImplementedError("Function parse_lectures is not yet implemented")
