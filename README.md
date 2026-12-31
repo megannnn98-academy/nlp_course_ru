@@ -10,9 +10,9 @@
 
 ## Практические задания на русском
 
-Русские версии **22 учебных ноутбуков**: 16 из недель 1–8 и шесть из недель 9–14, которые в ветке `2026` ещё готовятся. Исполняемый код и автоматические проверки сохранены; переведены текстовые ячейки и основные маркеры заданий. Английские оригиналы недель 1–8 остались только в [исходном репозитории](https://github.com/yandexdataschool/nlp_course/tree/2026), недель 9–14 — ещё и в папке `resources/_under_construction/26`.
+Русские версии **24 учебных ноутбуков**: 16 из недель 1–8, шесть из недель 9–14, которые в ветке `2026` ещё готовятся, и два дополнительных по классификации текстов. Исполняемый код и автоматические проверки сохранены; переведены текстовые ячейки и основные маркеры заданий. Английские оригиналы недель 1–8 остались только в [исходном репозитории](https://github.com/yandexdataschool/nlp_course/tree/2026), недель 9–14 — ещё и в папке `resources/_under_construction/26`.
 
-- **Неделя 1. Word Embeddings**: [seminar.ipynb](./week01_embeddings/seminar.ipynb) · [homework.ipynb](./week01_embeddings/homework.ipynb)
+- **Неделя 1. Word Embeddings**: [seminar.ipynb](./week01_embeddings/seminar.ipynb) · [homework.ipynb](./week01_embeddings/homework.ipynb) · дополнительно, классификация: [seminar.ipynb](./week01_embeddings/classification/seminar.ipynb) · [homework_part2.ipynb](./week01_embeddings/classification/homework_part2.ipynb)
 - **Неделя 2. Языковые модели**: [seminar.ipynb](./week02_lm/seminar.ipynb) · [homework_pytorch.ipynb](./week02_lm/homework_pytorch.ipynb)
 - **Неделя 3. Attention**: [practice_and_homework.ipynb](./week03_attention/practice_and_homework.ipynb)
 - **Неделя 4. Transfer Learning**: [seminar.ipynb](./week04_transfer/seminar.ipynb) · [homework.ipynb](./week04_transfer/homework.ipynb)
