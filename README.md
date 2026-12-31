@@ -10,7 +10,7 @@
 
 ## Практические задания на русском
 
-Русские версии всех **16 учебных ноутбуков**, доступных в ветке `2026` на момент перевода. Исполняемый код и автоматические проверки сохранены; переведены текстовые ячейки и основные маркеры заданий. Английские оригиналы остались только в [исходном репозитории](https://github.com/yandexdataschool/nlp_course/tree/2026).
+Русские версии **22 учебных ноутбуков**: 16 из недель 1–8 и шесть из недель 9–14, которые в ветке `2026` ещё готовятся. Исполняемый код и автоматические проверки сохранены; переведены текстовые ячейки и основные маркеры заданий. Английские оригиналы недель 1–8 остались только в [исходном репозитории](https://github.com/yandexdataschool/nlp_course/tree/2026), недель 9–14 — ещё и в папке `resources/_under_construction/26`.
 
 - **Неделя 1. Word Embeddings**: [seminar.ipynb](./week01_embeddings/seminar.ipynb) · [homework.ipynb](./week01_embeddings/homework.ipynb)
 - **Неделя 2. Языковые модели**: [seminar.ipynb](./week02_lm/seminar.ipynb) · [homework_pytorch.ipynb](./week02_lm/homework_pytorch.ipynb)
@@ -20,6 +20,10 @@
 - **Неделя 6. In-context Learning**: [seminar_ICL.ipynb](./week06_icl/seminar_ICL.ipynb) · [homework_ICL.ipynb](./week06_icl/homework_ICL.ipynb)
 - **Неделя 7. Эффективность и квантование**: [hw_quantization.ipynb](./week07_efficiency/hw_quantization.ipynb)
 - **Неделя 8. Fine-tuning**: [seminar.ipynb](./week08_finetuning/seminar.ipynb) · [homework.ipynb](./week08_finetuning/homework.ipynb)
+- **Неделя 9. RAG**: [practice.ipynb](./week09_retrieval/practice.ipynb)
+- **Неделя 10. ИИ-агенты**: [ysda_agents_sem.ipynb](./week10_agents/seminar/ysda_agents_sem.ipynb) · [week10_hw.ipynb](./week10_agents/homework/week10_hw.ipynb)
+- **Неделя 11. Интерпретируемость**: [seminar_interpretability.ipynb](./week11_interpretability/seminar_interpretability.ipynb) · [homework_interpretability.ipynb](./week11_interpretability/homework_interpretability.ipynb)
+- **Неделя 12. Мультимодальные LLM**: [vlm_practice_qwen25_omni.ipynb](./week12_multimodal/vlm_practice_qwen25_omni.ipynb)
 
 ## Программа
 
@@ -69,13 +73,16 @@
 
 **Семинар и домашнее задание:** практическое дообучение.
 
-### Темы, заявленные в программе, но пока без соответствующих каталогов в ветке `2026`
-- **Неделя 9.** Генерация с дополненным поиском (RAG): плотный векторный поиск и архитектуры RAG.
-- **Неделя 10.** AI-агенты: архитектуры агентов, инструменты и память.
-- **Неделя 11.** Интерпретируемость моделей: probing и механистическая интерпретируемость.
-- **Неделя 12.** Мультимодальные языковые модели.
-- **Неделя 13.** Разработка систем на базе LLM.
-- **Неделя 14.** AI-агенты в промышленной эксплуатации.
+### Недели 9–14
+
+В ветке `2026` оригинала эти материалы лежат в каталоге [`resources/_under_construction/26`](./resources/_under_construction/26): авторы ещё готовят их к новому запуску. Здесь переведены README и ноутбуки, слайды остались на английском.
+
+- [Неделя 9. Генерация с дополненным поиском (RAG)](./week09_retrieval/README.md): плотный векторный поиск и архитектуры RAG.
+- [Неделя 10. ИИ-агенты](./week10_agents/README.md): архитектуры агентов, инструменты и память.
+- [Неделя 11. Интерпретируемость моделей](./week11_interpretability/README.md): probing и механистическая интерпретируемость.
+- [Неделя 12. Мультимодальные языковые модели](./week12_multimodal/README.md).
+- [Неделя 13. Разработка систем на базе LLM](./week13_llm_systems/README.md).
+- [Неделя 14. ИИ-агенты в промышленной эксплуатации](./week14_agents_production/README.md).
 
 ## Авторы и команда курса
 
